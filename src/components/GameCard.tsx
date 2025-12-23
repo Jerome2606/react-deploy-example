@@ -29,7 +29,7 @@ export const GameCard = ({ game }: GameCardProps) => {
         <h3 className={styles.title}>{game.name}</h3>
 
         <div className={styles.rating}>
-          {renderStars()} <span className={styles.ratingValue}>{game.rating}</span>
+          {renderStars()} <span className={styles.ratingValue}>{game.rating.toFixed(1)}</span>
         </div>
 
         <div className={styles.genres}>
