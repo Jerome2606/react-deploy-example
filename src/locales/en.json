@@ -1,0 +1,23 @@
+{
+  "header": {
+    "title": "Game Library",
+    "search": "Search games..."
+  },
+  "filters": {
+    "allGames": "All Games",
+    "loadingGenres": "Loading genres...",
+    "genresError": "Failed to load genres"
+  },
+  "gameCard": {
+    "released": "Released"
+  },
+  "states": {
+    "loading": "Loading games...",
+    "error": "Error",
+    "noGames": "No games found. Try a different search or genre."
+  },
+  "language": {
+    "french": "Français",
+    "english": "English"
+  }
+}

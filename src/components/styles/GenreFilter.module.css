@@ -1,0 +1,40 @@
+.genreFilter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.genreFilter button {
+  padding: 8px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 20px;
+  background: white;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.genreFilter button:hover {
+  border-color: #1976d2;
+  background: #e3f2fd;
+}
+
+.genreFilter button.active {
+  background: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+.loading,
+.error {
+  padding: 16px;
+  text-align: center;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+}

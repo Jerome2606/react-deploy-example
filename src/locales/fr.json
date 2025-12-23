@@ -1,0 +1,23 @@
+{
+  "header": {
+    "title": "Bibliothèque de jeux",
+    "search": "Rechercher des jeux..."
+  },
+  "filters": {
+    "allGames": "Tous les jeux",
+    "loadingGenres": "Chargement des genres...",
+    "genresError": "Échec du chargement des genres"
+  },
+  "gameCard": {
+    "released": "Sorti le"
+  },
+  "states": {
+    "loading": "Chargement des jeux...",
+    "error": "Erreur",
+    "noGames": "Aucun jeu trouvé. Essayez une autre recherche ou un autre genre."
+  },
+  "language": {
+    "french": "Français",
+    "english": "English"
+  }
+}
